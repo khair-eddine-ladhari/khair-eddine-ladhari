@@ -206,14 +206,7 @@ Automated testing, API validation, authentication and authorization, action veri
 | Working with the OpenAI API | DataCamp |
 | Google UX Design Professional Certificate | Coursera |
 
-## Current Focus
 
-- **Agentic AI:** evidence-driven execution, reliable tool calling, bounded recovery, and human oversight.
-- **Computer vision:** image processing and industrial visual inspection, with a focus on defect detection.
-- **Data engineering foundations:** SQL, PostgreSQL, and relational database design.
-- **Software engineering:** automated testing, backend security, CI workflows, and containerization fundamentals.
-
----
 
 <div align="center">
 
