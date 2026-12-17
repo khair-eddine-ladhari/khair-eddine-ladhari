@@ -59,6 +59,11 @@ class KhairEddineLadhari:
 Internship in AI agents and LLM engineering, aligned with my interests in intelligent workflows and AI-powered software systems.
 
 
+
+
+
+
+
 ## Featured Engineering Projects
 
 ### [Computer Use AI Agent](https://github.com/khair-eddine-ladhari/computer_use-ai-agent) — Autonomous Desktop Automation
