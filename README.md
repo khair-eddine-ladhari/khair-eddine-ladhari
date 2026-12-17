@@ -175,17 +175,13 @@ Relational modeling, SQL queries, joins, aggregation, subqueries, views, indexin
 ![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
 
 Automated testing, API validation, authentication and authorization, action verification, and continuous integration.
-
-<details>
-<summary><strong>Product Design & Creative Tools</strong></summary>
-
-
+### Design & User Experience
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat&logo=adobepremierepro&logoColor=white)
-![UX Design](https://img.shields.io/badge/UX_Design-9C27B0?style=flat&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=flat&logo=adobepremierepro&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-9C27B0?style=flat&logoColor=white)
 
 
 
