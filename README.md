@@ -18,6 +18,8 @@ Computer Science Student | Tunisia 🇹🇳
 
 ---
 
+
+
 ## About Me
 
 I'm a computer science student and AI developer focused on building reliable, practical AI-powered software. My interests span **agentic systems, LLM engineering, retrieval-augmented generation (RAG), computer vision, and full-stack development**.
@@ -45,6 +47,17 @@ class KhairEddineLadhari:
             "Build for reliability and usability",
         ]
 ```
+
+
+
+## Professional Experience
+
+### AI Agents & LLM Engineering Intern — Designet
+
+**2026 · Two-month internship**
+
+Internship in AI agents and LLM engineering, aligned with my interests in intelligent workflows and AI-powered software systems.
+
 
 ## Featured Engineering Projects
 
@@ -116,13 +129,7 @@ A RAG application for exploring 5,317 Uber user reviews from December 2024, comb
 
 </details>
 
-## Professional Experience
 
-### AI Agents & LLM Engineering Intern — Designet
-
-**2026 · Two-month internship**
-
-Internship in AI agents and LLM engineering, aligned with my interests in intelligent workflows and AI-powered software systems.
 
 ## Technical Skills
 
