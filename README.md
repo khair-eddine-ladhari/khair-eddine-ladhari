@@ -61,7 +61,7 @@ A full-stack AI agent that translates natural-language requests into executable 
 - MongoDB-backed task tracking, conversation history, audit logs, and session restoration after refresh.
 - Automated backend tests, Playwright browser tests, and GitHub Actions continuous integration.
 
-`Next.js` `TypeScript` `React` `Zustand` `Express` `FastAPI` `CrewAI` `Gemini` `MongoDB` `Playwright` `GitHub Actions`
+`Next.js` `TypeScript` `React` `Express` `FastAPI` `CrewAI` `Gemini` `MongoDB` `Playwright` `GitHub Actions`
 
 > The agent operates inside a controlled browser-based desktop simulation, not the host operating system or the real internet.
 
@@ -164,7 +164,6 @@ Relational modeling, SQL queries, joins, aggregation, subqueries, views, indexin
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-43392E?style=flat&logoColor=white)
 
 ### Software Quality, Security & CI
 
@@ -176,14 +175,6 @@ Relational modeling, SQL queries, joins, aggregation, subqueries, views, indexin
 ![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
 
 Automated testing, API validation, authentication and authorization, action verification, and continuous integration.
-
-### Computer Vision & Image Processing — Active Learning
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-image](https://img.shields.io/badge/scikit--image-F79939?style=flat&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)
-
-Currently developing skills in image preprocessing, histograms, thresholding, segmentation, and industrial defect detection.
 
 <details>
 <summary><strong>Product Design & Creative Tools</strong></summary>
