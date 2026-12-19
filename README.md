@@ -4,8 +4,11 @@
 
 ### Building intelligent systems that turn AI into real-world action.
 
-**AI Developer · Agentic AI · Full-Stack Engineering**  
+**AI Developer · Agentic AI · LLMs & RAG · Computer Vision · Full-Stack Engineering**
+
 Computer Science Student | Tunisia 🇹🇳
+
+</div>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=flat&logo=framer&logoColor=white)](https://khaireddineladhari.framer.website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaireddine-ladhari-77505b302)
