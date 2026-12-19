@@ -19,14 +19,13 @@ Computer Science Student | Tunisia 🇹🇳
 
 ---
 
-
 ## About Me
 
 I'm a computer science student and AI developer focused on building reliable, practical AI-powered software. My interests span **agentic systems, LLM engineering, retrieval-augmented generation (RAG), computer vision, and full-stack development**.
 
 I enjoy working across the entire engineering lifecycle: from designing intelligent workflows and data architectures to implementing APIs, integrating models, validating system behavior, and creating intuitive user experiences.
 
-My goal is to build AI systems that do more than generate responses: they take meaningful actions, verify outcomes, handle failures, and keep users in control.
+My goal is to build intelligent systems that do more than generate responses: they take meaningful actions, analyze visual information, verify outcomes, handle failures, and keep users in control. I value reproducible experiments, measurable performance, and well-tested engineering.
 
 ```python
 class KhairEddineLadhari:
@@ -37,7 +36,7 @@ class KhairEddineLadhari:
             "Agentic AI & LLM Engineering",
             "Multi-Agent Systems & Tool Calling",
             "RAG & Vector Search",
-            "Computer Vision & Image Processing",
+            "Computer Vision & Industrial Visual Inspection",
             "Full-Stack & Backend Engineering",
             "SQL & Relational Databases",
         ]
@@ -45,10 +44,9 @@ class KhairEddineLadhari:
             "Verify before declaring success",
             "Keep humans in control",
             "Build for reliability and usability",
+            "Measure performance with reproducible evaluations",
         ]
 ```
-
-
 
 ## Professional Experience
 
@@ -57,12 +55,6 @@ class KhairEddineLadhari:
 **2026 · Two-month internship**
 
 Internship in AI agents and LLM engineering, aligned with my interests in intelligent workflows and AI-powered software systems.
-
-
-
-
-
-
 
 ## Featured Engineering Projects
 
@@ -82,6 +74,33 @@ A full-stack AI agent that translates natural-language requests into executable 
 `Next.js` `TypeScript` `React` `Express` `FastAPI` `CrewAI` `Gemini` `MongoDB` `Playwright` `GitHub Actions`
 
 > The agent operates inside a controlled browser-based desktop simulation, not the host operating system or the real internet.
+
+---
+
+### [Industrial Defect Detection](https://github.com/khair-eddine-ladhari/industrial_defect_detection) — Automated Visual Quality Inspection
+
+**Computer Vision · Industrial AI · Classical Image Processing**
+
+A classical computer vision pipeline that automatically classifies industrial surface images, segments potential defects, and localizes them with bounding boxes, without neural networks or pretrained models.
+
+- Bilateral filtering and multi-scale Black Top-Hat feature extraction for dark surface defects.
+- Connected-component analysis, area and shape filtering, and selective cross-scale confirmation to reduce false alarms.
+- Morphological closing and constrained seeded region growing to refine defect masks.
+- Systematic grid search, error analysis, and reproducible evaluation with component-disjoint development and test splits.
+- Five passing automated tests covering candidate rules, classification, mask growth, evaluation metrics, and dataset splitting.
+
+| Evaluation metric | V1.1 |
+| :--- | ---: |
+| Accuracy | **95.83%** |
+| Precision | 85.71% |
+| Recall | 80.00% |
+| F1-score | **82.76%** |
+| Mean mask IoU | 36.16% |
+| Average processing time | 1.164 s/image |
+
+Evaluated on 120 Kolektor Surface-Defect Dataset (KSDD) images, reserved from parameter tuning and reused for version comparison. Processing time is specific to the measured environment.
+
+`Python` `NumPy` `scikit-image` `Matplotlib` `unittest`
 
 ---
 
@@ -134,8 +153,6 @@ A RAG application for exploring 5,317 Uber user reviews from December 2024, comb
 
 </details>
 
-
-
 ## Technical Skills
 
 ### Agentic AI, LLMs & Retrieval Systems
@@ -149,6 +166,16 @@ A RAG application for exploring 5,317 Uber user reviews from December 2024, comb
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG-00897B?style=flat&logoColor=white)
 ![Tool Calling](https://img.shields.io/badge/Tool_Calling-0081CB?style=flat&logoColor=white)
+
+### Computer Vision & Image Processing
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![scikit-image](https://img.shields.io/badge/scikit--image-F7931E?style=flat&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-2563EB?style=flat&logoColor=white)
+![Image Segmentation](https://img.shields.io/badge/Image_Segmentation-0F766E?style=flat&logoColor=white)
+
+Classical image processing, denoising, contrast enhancement, adaptive thresholding, morphological operations, edge detection, multi-scale feature extraction, connected-component analysis, segmentation, defect localization, hyperparameter optimization, and performance evaluation (precision, recall, F1-score, and IoU).
 
 ### Programming Languages & Data
 
@@ -182,11 +209,13 @@ Relational modeling, SQL queries, joins, aggregation, subqueries, views, indexin
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logoColor=white)
+![unittest](https://img.shields.io/badge/Unit_Testing-3776AB?style=flat&logo=python&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
 
 Automated testing, API validation, authentication and authorization, action verification, and continuous integration.
+
 ### Design & User Experience
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
@@ -194,8 +223,6 @@ Automated testing, API validation, authentication and authorization, action veri
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=flat&logo=adobepremierepro&logoColor=white)
 ![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-9C27B0?style=flat&logoColor=white)
-
-
 
 ## Certifications & Coursework
 
@@ -213,8 +240,6 @@ Automated testing, API validation, authentication and authorization, action veri
 | Prompt Engineering with the OpenAI API | DataCamp |
 | Working with the OpenAI API | DataCamp |
 | Google UX Design Professional Certificate | Coursera |
-
-
 
 <div align="center">
 
