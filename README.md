@@ -170,7 +170,6 @@ A RAG application for exploring 5,317 Uber user reviews from December 2024, comb
 
 Image processing, segmentation, feature extraction, defect detection, and performance evaluation.
 
-Currently strengthening my NumPy and Matplotlib skills.
 
 ### Full-Stack & Backend Engineering
 
