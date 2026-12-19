@@ -9,7 +9,7 @@
 Computer Science Student | Tunisia 🇹🇳
 
 </div>
-<div align="center">
+<div >
 [![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=flat&logo=framer&logoColor=white)](https://khaireddineladhari.framer.website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaireddine-ladhari-77505b302)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khairdinldh@gmail.com)
