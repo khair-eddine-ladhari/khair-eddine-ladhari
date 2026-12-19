@@ -155,74 +155,39 @@ A RAG application for exploring 5,317 Uber user reviews from December 2024, comb
 
 ## Technical Skills
 
-### Agentic AI, LLMs & Retrieval Systems
+### Agentic AI & LLM Engineering
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F54703?style=flat&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF6F00?style=flat&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-00897B?style=flat&logoColor=white)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-0081CB?style=flat&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6F00?style=flat)
+![RAG](https://img.shields.io/badge/RAG-00897B?style=flat)
 
 ### Computer Vision & Image Processing
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-image](https://img.shields.io/badge/scikit--image-F7931E?style=flat&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-2563EB?style=flat&logoColor=white)
-![Image Segmentation](https://img.shields.io/badge/Image_Segmentation-0F766E?style=flat&logoColor=white)
+![scikit-image](https://img.shields.io/badge/scikit--image-F7931E?style=flat)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 
-Classical image processing, denoising, contrast enhancement, adaptive thresholding, morphological operations, edge detection, multi-scale feature extraction, connected-component analysis, segmentation, defect localization, hyperparameter optimization, and performance evaluation (precision, recall, F1-score, and IoU).
-
-### Programming Languages & Data
+### Full-Stack Engineering
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-
-### Databases & Storage
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-18181B?style=flat&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-4A154B?style=flat&logoColor=white)
-
-Relational modeling, SQL queries, joins, aggregation, subqueries, views, indexing fundamentals, and vector retrieval.
-
-### Full-Stack & Backend Engineering
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-### Software Quality, Security & CI
+### Databases & Retrieval
+
+![SQL](https://img.shields.io/badge/SQL-334155?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-18181B?style=flat)
+
+### Testing & Software Engineering
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logoColor=white)
-![unittest](https://img.shields.io/badge/Unit_Testing-3776AB?style=flat&logo=python&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
-
-Automated testing, API validation, authentication and authorization, action verification, and continuous integration.
-
-### Design & User Experience
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=flat&logo=adobepremierepro&logoColor=white)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-9C27B0?style=flat&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
 
 ## Certifications & Coursework
 
